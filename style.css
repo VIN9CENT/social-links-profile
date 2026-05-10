@@ -1,0 +1,118 @@
+/* Reset and Base Styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 8%);
+  min-height: 100vh;
+}
+
+/* Page Layout */
+.page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* Profile Card Block */
+.profile-card {
+  background-color: hsl(0, 0%, 12%);
+  border-radius: clamp(10px, 2vw, 12px);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  width: min(100%, 384px);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Profile Card Elements */
+.profile-card__avatar {
+  width: clamp(80px, 20vw, 100px);
+  height: clamp(80px, 20vw, 100px);
+  border-radius: 50%;
+  margin: 0 auto clamp(1rem, 3vw, 1.5rem);
+  display: block;
+}
+
+.profile-card__name {
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: hsl(0, 0%, 100%);
+}
+
+.profile-card__location {
+  color: hsl(75, 94%, 57%);
+  font-weight: 700;
+  font-size: clamp(0.8125rem, 2vw, 0.875rem);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.profile-card__bio {
+  color: hsl(0, 0%, 100%);
+  font-size: clamp(0.8125rem, 2vw, 0.875rem);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.profile-card__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.75rem, 2vw, 1rem);
+}
+
+.profile-card__link-item {
+  width: 100%;
+}
+
+.profile-card__link {
+  display: block;
+  width: 100%;
+  padding: clamp(0.625rem, 2vw, 0.75rem);
+  background-color: hsl(0, 0%, 20%);
+  color: hsl(0, 0%, 100%);
+  text-decoration: none;
+  border-radius: clamp(6px, 1.5vw, 8px);
+  font-weight: 700;
+  font-size: clamp(0.8125rem, 2vw, 0.875rem);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.profile-card__link:hover,
+.profile-card__link:focus {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 12%);
+  outline: none;
+}
+
+/* Attribution */
+.attribution {
+  font-size: clamp(0.625rem, 1.5vw, 0.6875rem);
+  text-align: center;
+  color: hsl(0, 0%, 100%);
+  margin-top: 1rem;
+}
+
+.attribution__link {
+  color: hsl(75, 94%, 57%);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.attribution__link:hover,
+.attribution__link:focus {
+  color: hsl(0, 0%, 100%);
+  text-decoration: underline;
+}
