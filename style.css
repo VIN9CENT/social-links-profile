@@ -1,3 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap");
+
+
+
 /* Reset and Base Styles */
 *,
 *::before,
@@ -8,7 +12,7 @@
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Outfit', sans-serif;
   font-size: 0.875rem;
   line-height: 1.5;
   color: hsl(0, 0%, 100%);
