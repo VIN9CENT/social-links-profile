@@ -9,7 +9,7 @@
 
 body {
   font-family: 'Inter', sans-serif;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: hsl(0, 0%, 100%);
   background-color: hsl(0, 0%, 8%);
@@ -29,19 +29,20 @@ body {
 /* Profile Card Block */
 .profile-card {
   background-color: hsl(0, 0%, 12%);
-  border-radius: clamp(10px, 2vw, 12px);
+  border-radius: clamp(0.625rem, 2vw, 0.75rem);
   padding: clamp(1.5rem, 5vw, 2.5rem);
-  width: min(100%, 384px);
+  width: min(100%, 24rem);
   text-align: center;
   margin-bottom: 1rem;
 }
 
 /* Profile Card Elements */
 .profile-card__avatar {
-  width: clamp(80px, 20vw, 100px);
-  height: clamp(80px, 20vw, 100px);
+  width: clamp(5rem, 20vw, 6.25rem);
+  height: clamp(5rem, 20vw, 6.25rem);
   border-radius: 50%;
-  margin: 0 auto clamp(1rem, 3vw, 1.5rem);
+  margin-inline: auto;
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
   display: block;
 }
 
@@ -84,7 +85,7 @@ body {
   background-color: hsl(0, 0%, 20%);
   color: hsl(0, 0%, 100%);
   text-decoration: none;
-  border-radius: clamp(6px, 1.5vw, 8px);
+  border-radius: clamp(0.375rem, 1.5vw, 0.5rem);
   font-weight: 700;
   font-size: clamp(0.8125rem, 2vw, 0.875rem);
   transition: background-color 0.3s ease, color 0.3s ease;
